@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "42dot Sans:Bold";
+  src: url("https://static.figma.com/font/42dotSans_wght__1") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+body {
+  box-sizing: border-box;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 21.44px 8px;
+  background: #950000;
+  color: #000;
+}
+
+h1 {
+  margin: 0;
+  font-family: "42dot Sans:Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: normal;
+  overflow-wrap: anywhere;
+}
